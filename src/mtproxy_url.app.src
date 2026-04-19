@@ -1,0 +1,13 @@
+{application, mtproxy_url, [
+    {description, "Erlang library for decoding and encoding Telegram MTProxy URLs"},
+    {vsn, git},
+    {registered, []},
+    {applications, [
+        kernel,
+        stdlib
+    ]},
+    {env, []},
+    {modules, []},
+    {licenses, ["MIT"]},
+    {links, [{"GitHub", "https://github.com/krot3232/mtproxy_url"}]}
+]}.
